@@ -1,19 +1,18 @@
 //
-//  ViewController.swift
+//  TabbarViewController.swift
 //  BookXpert
 //
-//  Created by chetu on 17/04/25.
+//  Created by chetu on 18/04/25.
 //
 
 import UIKit
 
-class ViewController: UIViewController {
+class TabbarViewController: UITabBarController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
+
         // Do any additional setup after loading the view.
     }
 
-
 }
-
